@@ -1,11 +1,12 @@
 # INFO-VOIDLINUX
 
-Notes on the Void Linux ecosystem, including derivative distributions and unofficial community repositories.
+Notes on the Void Linux ecosystem, including derivative distributions, unofficial binary repositories, and community user repositories.
 
 ## Table of Contents
 
 - [Void Linux Derivative Distributions](DISTRO.md)
 - [Unofficial Void Linux Repositories](REPO.md)
+- [Void Linux User Repositories](VOID-USER.md)
 
 ---
 
